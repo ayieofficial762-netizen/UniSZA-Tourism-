@@ -1,0 +1,1 @@
+alert("Welcome to UniSZA Tourism Sdn Bhd")

@@ -1,0 +1,35 @@
+body{
+    margin: 0;
+    background: #111;
+    color:white;
+    font-family:Arial;
+}
+
+.hero{
+    height:100vh;
+    
+    display:flex;
+    flex-direction:column;
+
+    justify-content:center;
+    align-items:center;
+}
+
+button{
+    padding:15px 30px;
+    border:none;
+    border-radius:10px;
+    cursor:pointer;
+}
+
+@media(max-width:768px){
+
+    h1{
+        font-size:30px;
+
+    }
+
+    .hero{
+        padding:20px;
+    }
+}
